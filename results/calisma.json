@@ -1,0 +1,63 @@
+{
+  "smoke": false,
+  "size": 320,
+  "epochs": 40,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "device": "Tesla T4",
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "smp": "0.6.0",
+  "transformers": "5.24.1",
+  "busi_dedup": {
+    "before": 647,
+    "after": 494,
+    "removed": 153,
+    "removed_label_conflict": 16
+  },
+  "sam_secim": [
+    {
+      "model": "MedSAM",
+      "bicim": "imagenet, kareye gerilir",
+      "pay": 20,
+      "dice": 0.8849872431582038,
+      "alan_orani": 1.0152822367194994
+    },
+    {
+      "model": "SAM",
+      "bicim": "imagenet, kareye gerilir",
+      "pay": 0,
+      "dice": 0.893998392200042,
+      "alan_orani": 0.9648499003525413
+    }
+  ],
+  "drive": ".",
+  "cross_dataset_removed": {
+    "BUSI": 0,
+    "BrEaST": 0
+  },
+  "split": {
+    "test": {
+      "images": 274,
+      "patients": 160
+    },
+    "train": {
+      "images": 1319,
+      "patients": 744
+    },
+    "val": {
+      "images": 282,
+      "patients": 160
+    }
+  },
+  "test_images": {
+    "BUS-BRA": 274,
+    "BrEaST": 252,
+    "BUSI": 494
+  },
+  "false_alarm_rate": 0.9924812030075187,
+  "normal_images": 133
+}
