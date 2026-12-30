@@ -1,0 +1,12 @@
+torch>=2.4
+segmentation-models-pytorch>=0.5
+albumentations>=2.0
+opencv-python-headless
+transformers>=4.45
+numpy
+pandas
+scipy
+matplotlib
+tqdm
+kagglehub
+gradio
